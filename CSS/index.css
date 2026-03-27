@@ -1,0 +1,117 @@
+@import "fonts.css";
+@import "colors.css";
+
+.small-text{
+    color: var(--or-champagne);
+}
+
+.dark-letters{
+    color: var(--gris-chaud);
+}
+
+h1, h2, h3, p{
+    color: var(--blanc-ivoire)
+}
+
+body{
+    font-family: Poppins;
+}
+
+.logo{
+    letter-spacing: 5px;
+    text-align: center;
+}
+
+.head{
+    margin-bottom: 50px;
+}
+
+h1{
+    font-size: 2.25rem;
+    font-weight:600;
+    text-align: center;
+}
+
+header{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+header img{
+    position: absolute;
+    z-index: -1;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(50%)
+}
+
+header logo{
+    font-size: 4rem;
+    font-family: Confortaa;
+    font-weight: 500;
+    color: #F5F2EC;
+}
+
+logo i{
+    color: var(--or-champagne) ; 
+    text-transform: uppercase;
+}
+
+.buttons{
+    display: flex;
+    flex-direction: row;
+    gap: 1.5rem;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+.buttons a{
+    padding: 25px 80px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 1.5rem;
+}
+
+.stroke-button{
+    border: 3px var(--gris-chaud) solid;
+    color: var(--blanc-ivoire);
+}
+
+.data-area p{
+    color: #F5F2EC;
+}
+
+.data-area{
+    background-color:#1A1A1A ;
+}
+
+.data-area span{
+   color: #C9A84C ;
+}
+
+.program{
+    background-color: #080808;
+}
+
+.card-transformation{
+    background-color: #1A1A1A ;
+}
+
+.card-force{
+    background-color: #1A1A1A ;
+}
+
+.card-mobilite{
+    background-color: #1A1A1A ;
+}
+
+.card-cardio{
+    background-color: #1A1A1A ;
+}
+
+.yellow-button{
+    background-color:#C9A84C ;
+}
