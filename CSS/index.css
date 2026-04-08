@@ -8,12 +8,14 @@
 
 .dark-letters{
     color: var(--gris-chaud);
+}
+
+.presentation{
     text-align: center;
 }
 
 h2{
     font-size: 2rem;
-    margin: 10px 50px;
     font-weight:600;
 }
 
@@ -175,3 +177,33 @@ article p{
     margin-bottom: 15px;
 }
 
+.accompaniement{
+    background-color: var(--charbon);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 60px;
+    padding-top: 60px;
+}
+
+.content{
+    margin: 55px;
+}
+
+.accompaniement ul{
+    color: var(--blanc-ivoire);
+}
+
+.personalized{
+    padding-bottom: 25px;
+}
+
+.content li{
+    padding-bottom: 15px;
+}
+ .content li::before{
+    content: url("/Images/icones/Text.svg");
+    margin-right: 15px;
+    display: inline-block;
+    vertical-align: middle;
+}
