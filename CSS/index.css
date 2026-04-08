@@ -3,10 +3,18 @@
 
 .small-text{
     color: var(--or-champagne);
+    font-size: 1.2rem;
 }
 
 .dark-letters{
     color: var(--gris-chaud);
+    text-align: center;
+}
+
+h2{
+    font-size: 2rem;
+    margin: 10px 50px;
+    font-weight:600;
 }
 
 h1, h2, h3, p{
@@ -32,6 +40,11 @@ h1{
     text-align: center;
 }
 
+h3{
+     font-size: 1.2rem;
+     font-weight:500;
+}
+
 header{
     height: 100vh;
     display: flex;
@@ -46,7 +59,7 @@ header img{
     width: 100%;
     height: 100%;
     object-fit: cover;
-    filter: brightness(50%)
+    filter: brightness(35%)
 }
 
 header logo{
@@ -56,9 +69,24 @@ header logo{
     color: #F5F2EC;
 }
 
+header h1{
+    font-size: 3.5rem;
+    margin: 10px;
+}
+
 logo i{
     color: var(--or-champagne) ; 
     text-transform: uppercase;
+}
+
+.subtitle{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.subtitle p{
+    color: var(--blanc-ivoire)
 }
 
 .buttons{
@@ -67,6 +95,10 @@ logo i{
     gap: 1.5rem;
     margin-top: 40px;
     margin-bottom: 40px;
+}
+
+.yellow-button{
+    background-color: #C9A84C;
 }
 .buttons a{
     padding: 25px 80px;
@@ -80,38 +112,66 @@ logo i{
     color: var(--blanc-ivoire);
 }
 
-.data-area p{
-    color: #F5F2EC;
+.data-area{
+    background: var(--charbon);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 120px 180px;
 }
 
-.data-area{
-    background-color:#1A1A1A ;
+.data-area p{
+    color: #F5F2EC;
+    font-size: 0.9rem;
+    
 }
 
 .data-area span{
    color: #C9A84C ;
+   font-weight: 600;
+   font-size: 2.7rem;
+   text-align: center;
+   display: block;
+
 }
 
 .program{
     background-color: #080808;
+    padding: 100px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
 }
 
-.card-transformation{
+.cards{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+    margin: 40px 0;
+}
+
+.cards article{
+    border-radius: 10px;
+    border: 0.1px var(--or-champagne) solid;
+    width:100%;
+    display: flex;
+    align-items: center;
     background-color: #1A1A1A ;
+    padding: 10px;
+    gap: 8px;
 }
 
-.card-force{
-    background-color: #1A1A1A ;
+.cards article img{
+    height: 50px;
+    margin:10px;
 }
 
-.card-mobilite{
-    background-color: #1A1A1A ;
+article h3{
+    margin-bottom: 0;
 }
 
-.card-cardio{
-    background-color: #1A1A1A ;
+article p{
+    margin-bottom: 15px;
 }
 
-.yellow-button{
-    background-color:#C9A84C ;
-}
