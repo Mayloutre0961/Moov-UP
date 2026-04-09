@@ -207,3 +207,36 @@ article p{
     display: inline-block;
     vertical-align: middle;
 }
+
+.feedback-area{
+    background-color: var(--noir-profond);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 180px;
+}
+
+.feedback-area .small-text{
+    padding-bottom: 55px;
+}
+
+.feedback-area img{
+    padding-bottom: 35px;
+}
+
+.feedback{
+    font-style: italic;
+    font-size: 1.2rem;
+    padding-bottom: 50px;
+}
+
+.name{
+    color: var(--or-champagne);
+    font-weight: 600;
+}
+
+.member{
+    font-weight: 100;
+    font-size: 1rem;
+}
