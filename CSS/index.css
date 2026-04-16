@@ -240,3 +240,47 @@ article p{
     font-weight: 100;
     font-size: 1rem;
 }
+
+.reservation{
+    background-color: var(--or-champagne);
+    padding: 50px;
+    padding-bottom: 70px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.reservation-title{
+    color: var(--noir-profond);
+}
+
+.reservation-presentation{
+    color: var(--charbon);
+    padding-bottom: 50px;
+   text-align: center;
+}
+
+input{
+    color: var(--charbon);
+    padding: 10px;
+    padding-left: 20px;
+    border-radius: 8px;
+    margin: 10px;
+    border: 0.01px var(--charbon) solid;
+    background-color: #B59844;
+}
+
+.black-button{
+    color: var(--blanc-ivoire);
+    background-color: var(--noir-profond);
+    padding: 15px 25px;
+    margin: 10px;
+    border-radius: 8px;
+}
+
+note{
+    text-align: center;
+    padding-top: 20px;
+    color: var(--charbon);
+}
