@@ -284,3 +284,47 @@ note{
     padding-top: 20px;
     color: var(--charbon);
 }
+
+footer{
+    background-color: var(--noir-profond);
+    
+}
+
+.first-part{
+
+}
+
+.logo-footer{
+    letter-spacing: 5px;
+     display: flex;
+    align-items: center;
+}
+
+footer logo{
+    color: var(--blanc-ivoire);
+    font-size: 1.5rem;
+}
+
+logo i{
+    font-weight: 600;
+}
+
+.small-footer{
+    font-size: 0.5rem;
+    color: var(--or-champagne);
+}
+
+footer h4{
+    color: var(--or-champagne);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+footer p{
+    color: #b3b0aa;
+    font-size: 0.8rem;
+}
+
+small{
+    color: var(--gris-chaud);
+}
