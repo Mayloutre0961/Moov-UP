@@ -49,6 +49,7 @@ h3{
 
 header{
     height: 100vh;
+    position: relative;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -112,6 +113,14 @@ logo i{
 .stroke-button{
     border: 3px var(--gris-chaud) solid;
     color: var(--blanc-ivoire);
+}
+
+.vertical-gold-line{
+    background-color: var(--or-champagne);
+    height: 4%;
+    width: 1px;
+    position: absolute;
+    bottom: 40px;
 }
 
 .data-area{
@@ -231,6 +240,13 @@ article p{
     padding-bottom: 50px;
 }
 
+.gold-line{
+    height: 1px;
+    width: 80%;
+    background-color: var(--or-champagne);
+    margin-bottom: 25px;
+}
+
 .name{
     color: var(--or-champagne);
     font-weight: 600;
@@ -291,13 +307,20 @@ footer{
 }
 
 .first-part{
-
+    display: flex;
+    justify-content: space-between;
+    padding: 70px 70px;
+    align-items: center;
 }
 
 .logo-footer{
     letter-spacing: 5px;
-     display: flex;
-    align-items: center;
+    
+}
+
+.info{
+    display: flex;
+    gap: 50px;
 }
 
 footer logo{
@@ -312,6 +335,7 @@ logo i{
 .small-footer{
     font-size: 0.5rem;
     color: var(--or-champagne);
+    letter-spacing: 0.35em;
 }
 
 footer h4{
@@ -325,6 +349,16 @@ footer p{
     font-size: 0.8rem;
 }
 
+.grey-line{
+    height: 1px;
+    background-color: var(--gris-chaud);
+    margin: 0 70px;
+}
+
 small{
     color: var(--gris-chaud);
+    display: block;
+    text-align: center;
+    margin-top: 30px;
+    padding-bottom: 70px;
 }
