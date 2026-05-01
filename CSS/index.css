@@ -37,7 +37,6 @@ body{
 }
 
 h1{
-    font-size: 2.25rem;
     font-weight:600;
     text-align: center;
 }
@@ -390,4 +389,48 @@ small{
     text-align: center;
     margin-top: 30px;
     padding-bottom: 70px;
+}
+
+@media screen and (max-width: 768px) {
+    .buttons{
+        flex-direction: column;
+        margin-top: 150px;
+        margin-bottom: 20px;
+    }
+
+    .buttons a{
+        font-size: 0.9rem;
+        padding: 20px 50px;
+        text-align: center;
+    }
+
+    header h1{
+        font-size: 2rem;
+    }
+
+    .note{
+        text-align: center;
+        font-size: 0.8rem;
+    }
+
+    .vertical-gold-line{
+        display: none;
+    }
+
+    .data-area{
+        flex-direction: column;
+        padding: 50px 1rem;
+        gap: 30px
+        
+    }
+
+    .data-area span{
+        font-size: 2rem;
+    }
+
+    .data-area p{
+        font-size: 0.8rem;
+
+    }
+
 }
