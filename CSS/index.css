@@ -403,6 +403,7 @@ small{
     .small-text{
     color: var(--or-champagne);
     font-size: 1rem;
+        text-align: center;
     }
 
     h2{
@@ -472,4 +473,28 @@ small{
         margin:50px 0;
     }
 
+    .accompaniement{
+        flex-direction: column-reverse;
+        padding-top: 30px;
+    }
+
+    .accompaniement>img{
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .content{
+        margin-top: 10px;
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+    .feedback{
+        padding-right: 20px;
+        padding-left: 20px;
+    }
+
+    .feedback-area{
+    padding: 40px 20px;
+}
 }
