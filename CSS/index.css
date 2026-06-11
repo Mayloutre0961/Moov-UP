@@ -497,4 +497,36 @@ small{
     .feedback-area{
     padding: 40px 20px;
 }
+
+    .reservation{
+        padding: 40px 20px;
+        
+    }
+
+    .reservation-presentation{
+        text-align: left;
+    }
+
+    note{
+        text-align: left;
+    }
+
+    input{
+        width: 100%;
+        margin: 0;
+    }
+    form{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+    }
+    .black-button{
+        margin: 0;
+    }
+
+    .logo-footer{
+        justify-content: left;
+        padding-left: 0px;
+    }
 }
