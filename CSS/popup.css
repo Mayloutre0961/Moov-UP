@@ -1,0 +1,49 @@
+#inscription-popup{
+    width: min(600px,80vw);
+    background-color: var(--charbon);
+    border: var(--or-champagne) solid 1px;
+
+}
+
+#inscription-popup::backdrop{
+    backdrop-filter: blur(3px) brightness(0.7);
+}
+
+.fermer{
+    position: absolute;
+    top: 0.5rem;
+     right: 1rem;
+     font-size: 1.5rem;
+     cursor: pointer;
+     color: var(--or-champagne);
+   
+}
+
+.titre-popup{
+    text-align: center;
+    color: var(--or-champagne);
+}
+
+.texte-popup{
+    text-align: center;
+    color: var(--blanc-ivoire);
+}
+
+.container-form-popup{
+    display: flex ;
+    justify-content: space-between;
+    gap: 15px;
+    margin: 35px 20px;
+}
+
+.container-form-popup input{
+    width: 100%;
+    background-color: var(--blanc-ivoire);
+    border: 0.5px solid var(--or-champagne);
+}
+
+.container-form-popup button{
+    background-color: var(--or-champagne);
+    padding: 0 20px;
+    border-radius: 8px;
+}

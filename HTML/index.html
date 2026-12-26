@@ -4,8 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Moov'Up</title>
+    <!--<link rel="stylesheet" href="/css/reset2.css">-->
     <link rel="stylesheet" href="/CSS/reset.css">
     <link rel="stylesheet" href="/CSS/index.css">
+    <link rel="stylesheet" href="/CSS/popup.css">
+
 </head>
 <body>
     <header>
@@ -165,5 +168,19 @@
             <div class="grey-line"></div>
             <small>&copy; 2026 Moov'UP Lyon · Tous droits réservés</small>
         </footer>
+            <dialog id="inscription-popup">
+                <form onsubmit="valider(event)" id="formulaire-inscription">
+                    <button type="button" class="fermer" aria-label="fermer la popup" onclick="closePopup()">x</button>
+                    <p & id="validation">Vous êtes inscrit.e à notre newsletter !</p>
+                    <h2 class="titre-popup">Inscription</h2>
+                    <p class="texte-popup">Inscrivez-vous à notre newsletter (promis, bons plans garantis)</p>
+
+                    <div class="container-form-popup">
+                        <input type="email" placeholder="Votre mail" required>
+                        <button type="submit">Envoyer</button>
+                    </div>
+                </form>
+            </dialog>
+    <script src="/JavaScript/popup.js"></script>
 </body>
 </html>
