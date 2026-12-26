@@ -217,7 +217,7 @@ article p{
     padding-bottom: 15px;
 }
  .content li::before{
-    content: url("../Images/icones/Text.svg");
+    content: url("./Images/icones/Text.svg");
     margin-right: 15px;
     display: inline-block;
     vertical-align: middle;
